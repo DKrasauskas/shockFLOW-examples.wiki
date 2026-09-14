@@ -18,3 +18,7 @@ examples.run_cylinder_example(
     Debug=True
 )
 ```
+
+For example, running this for 2 minutes on NVIDIA RTX5070:
+https://github.com/user-attachments/assets/20f2ce01-613a-4045-a6ba-5ae3e62f0632
+
