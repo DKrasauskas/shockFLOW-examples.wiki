@@ -260,6 +260,10 @@ A colormap to be used for the output video.
 | `plasma_reversed` | 
 | `grayscale` | 
 
+```yaml
+colormap: turbo
+```
+
 ## `fields_to_rasterize`
  
 A list of fields to rasterize into video files using ffmpeg. Each entry (`field1`, `field2`, ...) defines one output video.
