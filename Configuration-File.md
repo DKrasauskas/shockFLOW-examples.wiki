@@ -244,7 +244,22 @@ Scaling factor applied to boundary conditions.
 ```yaml
 bc_scale: 1
 ```
+## `colormap`
  
+A colormap to be used for the output video.
+ 
+### Available colormaps:
+ An optional argument to set the colormap. Defaults to viridis.
+| colormap |
+|---|
+| `viridis` | 
+| `viridis_reversed` | 
+| `turbo` |
+| `turbo_reversed` | 
+| `plasma` |
+| `plasma_reversed` | 
+| `grayscale` | 
+
 ## `fields_to_rasterize`
  
 A list of fields to rasterize into video files using ffmpeg. Each entry (`field1`, `field2`, ...) defines one output video.
