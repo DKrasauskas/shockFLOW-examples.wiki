@@ -12,8 +12,8 @@ Of course, you can specify custom domain and parameters for this example:
 ```python
 import shockFLOW.examples as examples
 examples.run_cylinder_example(
-    dimx=4000, 
-    dimy=2000, 
+    dimx=4000, dimy=2000, 
+    screen_x=2000, screen_y=1000, 
     simulation_end=500, 
     Debug=True
 )
